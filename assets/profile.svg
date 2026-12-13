@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1128" viewBox="0 0 880 1128" role="img" aria-labelledby="title">
+<title id="title">Aradhya Godambe: machine learning profile, tech stack, projects and contacts</title>
+<style>
+  text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#F8FAFC}
+  .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#CBD5E1}
+  .m{font-size:11px;fill:#94A3B8}
+  .h{font-size:14px;font-weight:700}
+  .n{font-size:15px;font-weight:700}
+  .hi{fill:#38BDF8;font-weight:700}
+  .c{fill:#1E293B;stroke:#334155}
+  .p text{font-size:11px;text-anchor:middle}
+  .d text{fill:#0F172A}
+  .ic{fill:none;stroke:#94A3B8;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .ph{opacity:0;animation:show 15s linear infinite}
+  .cv{animation:15s infinite}
+  .t1 .cv{animation-name:k1}
+  .t2 .cv{animation-name:k2}
+  .t3 .cv{animation-name:k3}
+  .t2,.t2 .cv{animation-delay:5s}
+  .t3,.t3 .cv{animation-delay:10s}
+  .cur{animation:blink 1s step-end infinite}
+  .dot{animation:pulse 2s ease-in-out infinite}
+  @keyframes show{0%,33.32%{opacity:1}33.34%,100%{opacity:0}}
+  @keyframes k1{0%{transform:translateX(0);animation-timing-function:steps(38)}13%{transform:translateX(365px)}27%{transform:translateX(365px);animation-timing-function:steps(38)}32%,100%{transform:translateX(0)}}
+  @keyframes k2{0%{transform:translateX(0);animation-timing-function:steps(27)}11%{transform:translateX(259px)}27%{transform:translateX(259px);animation-timing-function:steps(27)}32%,100%{transform:translateX(0)}}
+  @keyframes k3{0%{transform:translateX(0);animation-timing-function:steps(32)}12%{transform:translateX(307px)}27%{transform:translateX(307px);animation-timing-function:steps(32)}32%,100%{transform:translateX(0)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{50%{opacity:.3}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.t1{opacity:1}.cv{display:none}}
+</style>
+
+<rect x=".5" y=".5" width="879" height="1127" rx="16" fill="#0F172A" stroke="#334155"/>
+
+<!-- HEADER -->
+<rect class="c" x="24" y="24" width="832" height="168" rx="12"/>
+<text x="48" y="66" font-size="30" font-weight="700">Aradhya Godambe</text>
+<text class="m" x="340" y="66" style="font-size:14px">@Aradhyagodambe</text>
+<circle class="dot" cx="760" cy="56" r="4" fill="#38BDF8"/>
+<text class="m" x="772" y="60">building</text>
+<text class="m" x="48" y="102" style="font-size:16px">&gt;</text>
+<g class="ph t1">
+  <text x="68" y="102" font-size="16" textLength="365" lengthAdjust="spacingAndGlyphs">Machine Learning | Deep Learning | NLP</text>
+  <g class="cv"><rect x="68" y="84" width="390" height="24" fill="#1E293B"/><rect class="cur" x="68" y="87" width="8" height="18" fill="#38BDF8"/></g>
+</g>
+<g class="ph t2">
+  <text x="68" y="102" font-size="16" textLength="259" lengthAdjust="spacingAndGlyphs">Turning Data Into Decisions</text>
+  <g class="cv"><rect x="68" y="84" width="390" height="24" fill="#1E293B"/><rect class="cur" x="68" y="87" width="8" height="18" fill="#38BDF8"/></g>
+</g>
+<g class="ph t3">
+  <text x="68" y="102" font-size="16" textLength="307" lengthAdjust="spacingAndGlyphs">Currently Learning &amp; Building...</text>
+  <g class="cv"><rect x="68" y="84" width="390" height="24" fill="#1E293B"/><rect class="cur" x="68" y="87" width="8" height="18" fill="#38BDF8"/></g>
+</g>
+<g class="p" fill="#334155">
+  <rect x="48" y="120" width="204" height="22" rx="11"/><text x="150" y="135">B.Tech IT @ KITS (2022–2026)</text>
+  <rect x="260" y="120" width="216" height="22" rx="11"/><text x="368" y="135">Building real-world ML systems</text>
+  <rect x="48" y="150" width="250" height="22" rx="11"/><text x="173" y="165">Focus: Deep Learning, NLP &amp; PyTorch</text>
+  <rect x="306" y="150" width="270" height="22" rx="11"/><text x="441" y="165">Ask me about: ML, Python, Data Science</text>
+</g>
+
+<!-- TECH STACK -->
+<text class="h" x="24" y="220">Tech stack</text>
+
+<!-- Languages -->
+<g transform="translate(24,232)">
+  <rect class="c" width="408" height="76" rx="10"/><text class="m" x="16" y="24">Languages</text>
+  <g class="p" fill="#475569">
+    <rect x="16" y="38" width="58" height="22" rx="11"/><text x="45" y="53">Python</text>
+    <rect x="80" y="38" width="28" height="22" rx="11"/><text x="94" y="53">C</text>
+    <rect x="114" y="38" width="38" height="22" rx="11"/><text x="133" y="53">SQL</text>
+    <rect x="158" y="38" width="46" height="22" rx="11"/><text x="181" y="53">Bash</text>
+  </g>
+</g>
+
+<!-- ML and Data Science -->
+<g transform="translate(448,232)">
+  <rect class="c" width="408" height="76" rx="10"/><text class="m" x="16" y="24">ML &amp; Data Science</text>
+  <g class="p" fill="#334155">
+    <rect x="16" y="38" width="66" height="22" rx="11"/><text x="49" y="53">PyTorch</text>
+    <rect x="88" y="38" width="98" height="22" rx="11"/><text x="137" y="53">scikit-learn</text>
+    <rect x="192" y="38" width="58" height="22" rx="11"/><text x="221" y="53">Pandas</text>
+    <rect x="256" y="38" width="52" height="22" rx="11"/><text x="282" y="53">NumPy</text>
+    <rect x="314" y="38" width="58" height="22" rx="11"/><text x="343" y="53">OpenCV</text>
+  </g>
+</g>
+
+<!-- Generative AI and LLM Systems -->
+<g transform="translate(24,320)">
+  <rect class="c" width="408" height="136" rx="10"/><text class="m" x="16" y="24">Generative AI &amp; LLM Systems</text>
+  <g class="p" fill="#0F172A" stroke="#475569">
+    <rect x="16" y="38" width="224" height="22" rx="11"/>
+    <rect x="246" y="38" width="144" height="22" rx="11"/>
+    <rect x="16" y="68" width="84" height="22" rx="11"/>
+    <rect x="106" y="68" width="98" height="22" rx="11"/>
+    <rect x="210" y="68" width="158" height="22" rx="11"/>
+    <rect x="16" y="98" width="236" height="22" rx="11"/>
+    <rect x="258" y="98" width="78" height="22" rx="11"/>
+    <rect x="342" y="98" width="46" height="22" rx="11"/>
+  </g>
+  <g class="p">
+    <text x="128" y="53">RAG (Hybrid Search &amp; Reranking)</text>
+    <text x="318" y="53">LoRA / QLoRA (PEFT)</text>
+    <text x="58" y="83">LlamaIndex</text>
+    <text x="155" y="83">Hugging Face</text>
+    <text x="289" y="83">Sentence-Transformers</text>
+    <text x="134" y="113">Quantization (bitsandbytes / AWQ)</text>
+    <text x="297" y="113">LangChain</text>
+    <text x="365" y="113">vLLM</text>
+  </g>
+</g>
+
+<!-- DevOps, Infra and Observability -->
+<g transform="translate(448,320)">
+  <rect class="c" width="408" height="136" rx="10"/><text class="m" x="16" y="24">DevOps, Infra &amp; Observability</text>
+  <g class="p d" fill="#94A3B8">
+    <rect x="16" y="38" width="58" height="22" rx="11"/><text x="45" y="53">Docker</text>
+    <rect x="80" y="38" width="52" height="22" rx="11"/><text x="106" y="53">Linux</text>
+    <rect x="138" y="38" width="38" height="22" rx="11"/><text x="157" y="53">Git</text>
+    <rect x="16" y="68" width="112" height="22" rx="11"/><text x="72" y="83">GitHub Actions</text>
+    <rect x="134" y="68" width="58" height="22" rx="11"/><text x="163" y="83">pytest</text>
+    <rect x="16" y="98" width="124" height="22" rx="11"/><text x="78" y="113">Weights &amp; Biases</text>
+  </g>
+</g>
+
+<!-- Vector and Data Stores -->
+<g transform="translate(24,468)">
+  <rect class="c" width="408" height="76" rx="10"/><text class="m" x="16" y="24">Vector &amp; Data Stores</text>
+  <g class="p" fill="#475569">
+    <rect x="16" y="38" width="52" height="22" rx="11"/><text x="42" y="53">FAISS</text>
+    <rect x="74" y="38" width="72" height="22" rx="11"/><text x="110" y="53">ChromaDB</text>
+    <rect x="152" y="38" width="158" height="22" rx="11"/><text x="231" y="53">PostgreSQL (pgvector)</text>
+    <rect x="316" y="38" width="52" height="22" rx="11"/><text x="342" y="53">Redis</text>
+  </g>
+</g>
+
+<!-- Backend and LLM Serving -->
+<g transform="translate(448,468)">
+  <rect class="c" width="408" height="76" rx="10"/><text class="m" x="16" y="24">Backend &amp; LLM Serving</text>
+  <g class="p" fill="#64748B">
+    <rect x="16" y="38" width="66" height="22" rx="11"/><text x="49" y="53">FastAPI</text>
+    <rect x="88" y="38" width="72" height="22" rx="11"/><text x="124" y="53">Pydantic</text>
+    <rect x="166" y="38" width="52" height="22" rx="11"/><text x="192" y="53">Flask</text>
+    <rect x="224" y="38" width="72" height="22" rx="11"/><text x="260" y="53">Gunicorn</text>
+  </g>
+</g>
+
+<!-- PROJECTS -->
+<text class="h" x="24" y="576">Featured projects</text>
+
+<!-- Project 1: quire -->
+<g transform="translate(24,588)">
+  <rect class="c" width="832" height="144" rx="10"/>
+  <text class="n" x="16" y="28">quire</text>
+  <text class="m" x="816" y="28" text-anchor="end">Solo project</text>
+  <text class="s" x="16" y="52">Local RAG assistant answering questions over personal PDFs with file &amp; page citations.</text>
+  <text class="s" x="16" y="78">• Cross-encoder reranking over embeddings<tspan x="16" dy="20">• Per-doc filtering &amp; follow-ups</tspan></text>
+  <text class="s" x="428" y="78">• 4-bit quantized Zephyr-7B on free Colab T4<tspan x="428" dy="20">• 100% local runtime</tspan></text>
+  <g class="p" fill="#334155">
+    <rect x="16" y="110" width="58" height="20" rx="10"/><text x="45" y="124">Python</text>
+    <rect x="80" y="110" width="84" height="20" rx="10"/><text x="122" y="124">LlamaIndex</text>
+    <rect x="170" y="110" width="78" height="20" rx="10"/><text x="209" y="124">Zephyr-7B</text>
+    <rect x="254" y="110" width="158" height="20" rx="10"/><text x="333" y="124">Sentence-Transformers</text>
+    <rect x="418" y="110" width="92" height="20" rx="10"/><text x="464" y="124">pymupdf4llm</text>
+  </g>
+</g>
+
+<!-- Project 2: Anemia Detection -->
+<g transform="translate(24,744)">
+  <rect class="c" width="832" height="144" rx="10"/>
+  <text class="n" x="16" y="28">Anemia Detection via Eye Conjunctiva Color</text>
+  <text class="m" x="816" y="28" text-anchor="end">Team of 4 · 3 months · Live Demo</text>
+  <text class="s" x="16" y="52">Non-invasive anemia screening from a single eye photo via an SVM and a Flask web app.</text>
+  <text class="s" x="16" y="78">• <tspan class="hi">95% accuracy</tspan><tspan x="16" dy="20">• 512-dim 3D OpenCV color histograms</tspan></text>
+  <text class="s" x="428" y="78">• Albumentations preprocessing<tspan x="428" dy="20">• Deployed on Render + Gunicorn</tspan></text>
+  <g class="p" fill="#334155">
+    <rect x="16" y="110" width="58" height="20" rx="10"/><text x="45" y="124">Python</text>
+    <rect x="80" y="110" width="98" height="20" rx="10"/><text x="129" y="124">scikit-learn</text>
+    <rect x="184" y="110" width="38" height="20" rx="10"/><text x="203" y="124">SVM</text>
+    <rect x="228" y="110" width="52" height="20" rx="10"/><text x="254" y="124">Flask</text>
+    <rect x="286" y="110" width="58" height="20" rx="10"/><text x="315" y="124">OpenCV</text>
+    <rect x="350" y="110" width="98" height="20" rx="10"/><text x="399" y="124">Tailwind CSS</text>
+  </g>
+</g>
+
+<!-- Project 3: ML from Scratch -->
+<g transform="translate(24,900)">
+  <rect class="c" width="832" height="144" rx="10"/>
+  <text class="n" x="16" y="28">Machine Learning from Scratch</text>
+  <text class="m" x="816" y="28" text-anchor="end">Solo project</text>
+  <text class="s" x="16" y="52">Classical ML algorithms implemented using only Python and NumPy.</text>
+  <text class="s" x="16" y="78">• Done: Linear/Logistic Regression, KNN, Naive Bayes<tspan x="16" dy="20">• Deep Learning repo next</tspan></text>
+  <text class="s" x="428" y="78">• In progress: SVM, Trees, RF, K-Means, PCA</text>
+  <g class="p" fill="#334155">
+    <rect x="16" y="110" width="58" height="20" rx="10"/><text x="45" y="124">Python</text>
+    <rect x="80" y="110" width="52" height="20" rx="10"/><text x="106" y="124">NumPy</text>
+  </g>
+</g>
+
+<!-- FOOTER -->
+<rect class="c" x="24" y="1056" width="832" height="48" rx="10"/>
+<path class="ic" transform="translate(112,1072)" d="M1 1h14v14H1zM4.5 7v5M4.5 4.5v.1M8 12V7M8 9.5c0-3 4-3 4 0V12"/>
+<text class="s" x="136" y="1085">linkedin.com/in/aradhyagodambe</text>
+<path class="ic" transform="translate(407,1072)" d="M1 3h14v10H1zM1 4l7 5 7-5"/>
+<text class="s" x="431" y="1085">aradhyagodambe@gmail.com</text>
+<path class="ic" transform="translate(659,1072)" d="M4 1h8a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM12 4v.1"/>
+<text class="s" x="683" y="1085">@aradhyagodambe</text>
+</svg>
